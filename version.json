@@ -1,0 +1,7 @@
+{
+ "versionCode": 4,
+ "versionName": "1.2.1",
+ "apk": "MyDesk-4.apk",
+ "sha256": "67ee65200a62da2fc608f4a4b805e5e4e434b90111ad3f531827fc9850bcd10d",
+ "notes": "Updates now come from the my-desk-updates repo, not GitHub Pages."
+}
