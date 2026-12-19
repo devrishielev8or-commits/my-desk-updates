@@ -1,7 +1,7 @@
 {
- "versionCode": 6,
- "versionName": "1.4",
- "apk": "MyDesk-6.apk",
- "sha256": "38d3932b0fb1958330a067c8b32d2da8d71582264949d7422b40ce08f25d1748",
- "notes": "Smoother and faster. New: Client Goals with teal client reminders."
+ "versionCode": 7,
+ "versionName": "1.5",
+ "apk": "MyDesk-7.apk",
+ "sha256": "5ce17763bd36bbbea4bf1017348dcbb6c80bafa47bb240a243c2ef4589c80792",
+ "notes": "New tool: Sword Words. Save key lines, practice them, get them before a pitch."
 }
