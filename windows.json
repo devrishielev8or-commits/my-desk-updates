@@ -1,0 +1,7 @@
+{
+ "build": 2,
+ "version": "1.4.1",
+ "exe": "MyDesk-win-2.exe",
+ "sha256": "7d2d6b98f505aa45b82d69bc21f5b8152ae0977b9e112d0cd9b4e9099367a40f",
+ "notes": "PC app now updates itself from GitHub."
+}
