@@ -1,7 +1,7 @@
 {
- "build": 2,
- "version": "1.4.1",
- "exe": "MyDesk-win-2.exe",
- "sha256": "7d2d6b98f505aa45b82d69bc21f5b8152ae0977b9e112d0cd9b4e9099367a40f",
- "notes": "PC app now updates itself from GitHub."
+ "build": 3,
+ "version": "1.5",
+ "exe": "MyDesk-win-3.exe",
+ "sha256": "0df26ae43c989b268d0fa5cbb6b4d845efddbf616cfb59e60f2d9f1c03ca1d36",
+ "notes": "New tool: Sword Words. Save key lines, practice them, get them before a pitch."
 }
