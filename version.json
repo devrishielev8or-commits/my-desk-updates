@@ -1,7 +1,7 @@
 {
- "versionCode": 7,
- "versionName": "1.5",
- "apk": "MyDesk-7.apk",
- "sha256": "5ce17763bd36bbbea4bf1017348dcbb6c80bafa47bb240a243c2ef4589c80792",
- "notes": "New tool: Sword Words. Save key lines, practice them, get them before a pitch."
+ "versionCode": 8,
+ "versionName": "1.6",
+ "apk": "MyDesk-8.apk",
+ "sha256": "214a4c5d29552793b1d3ed7ee620b06c92e84b5b62569b8eff4725d0a080ada7",
+ "notes": "Task list: mark a task as yours or someone's, and reminders are now optional."
 }
