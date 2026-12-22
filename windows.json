@@ -1,7 +1,7 @@
 {
- "build": 3,
- "version": "1.5",
- "exe": "MyDesk-win-3.exe",
- "sha256": "0df26ae43c989b268d0fa5cbb6b4d845efddbf616cfb59e60f2d9f1c03ca1d36",
- "notes": "New tool: Sword Words. Save key lines, practice them, get them before a pitch."
+ "build": 4,
+ "version": "1.6",
+ "exe": "MyDesk-win-4.exe",
+ "sha256": "af174cfda940b5d881fb46171f76932238734dd611d6301437f039e2d6719d59",
+ "notes": "Task list: mark a task as yours or someone's, and reminders are now optional."
 }
