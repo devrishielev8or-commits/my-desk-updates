@@ -1,7 +1,7 @@
 {
- "versionCode": 8,
- "versionName": "1.6",
- "apk": "MyDesk-8.apk",
- "sha256": "214a4c5d29552793b1d3ed7ee620b06c92e84b5b62569b8eff4725d0a080ada7",
- "notes": "Task list: mark a task as yours or someone's, and reminders are now optional."
+ "versionCode": 9,
+ "versionName": "1.7",
+ "apk": "MyDesk-9.apk",
+ "sha256": "b595abb4b4e5280753f77fe76d60d5411fecd680e9e60bc7876f9c926a726fc9",
+ "notes": "One sheet link for all tools: paste it once in Settings."
 }
