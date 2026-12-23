@@ -1,7 +1,7 @@
 {
- "build": 4,
- "version": "1.6",
- "exe": "MyDesk-win-4.exe",
- "sha256": "af174cfda940b5d881fb46171f76932238734dd611d6301437f039e2d6719d59",
- "notes": "Task list: mark a task as yours or someone's, and reminders are now optional."
+ "build": 5,
+ "version": "1.7",
+ "exe": "MyDesk-win-5.exe",
+ "sha256": "cc7ea9d427251e8c6285df2d18facc7bcaa114749a36f31234de62279b1fc577",
+ "notes": "One sheet link for all tools: paste it once in Settings."
 }
