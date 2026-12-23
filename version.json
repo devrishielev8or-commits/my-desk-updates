@@ -1,7 +1,7 @@
 {
- "versionCode": 9,
- "versionName": "1.7",
- "apk": "MyDesk-9.apk",
- "sha256": "b595abb4b4e5280753f77fe76d60d5411fecd680e9e60bc7876f9c926a726fc9",
- "notes": "One sheet link for all tools: paste it once in Settings."
+ "versionCode": 10,
+ "versionName": "1.6",
+ "apk": "MyDesk-10.apk",
+ "sha256": "d4822c924aa2f7c51c0de5e67e863abfbd9d8405f79e192af07e7bdc5413bea6",
+ "notes": "Back to version 1.6."
 }
