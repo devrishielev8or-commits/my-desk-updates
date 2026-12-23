@@ -1,7 +1,7 @@
 {
- "build": 5,
- "version": "1.7",
- "exe": "MyDesk-win-5.exe",
- "sha256": "cc7ea9d427251e8c6285df2d18facc7bcaa114749a36f31234de62279b1fc577",
- "notes": "One sheet link for all tools: paste it once in Settings."
+ "build": 6,
+ "version": "1.7.1",
+ "exe": "MyDesk-win-6.exe",
+ "sha256": "6806cb0ae0354a35112207f7e27f21909aaf881984f61474dff18d3384ccf104",
+ "notes": "Fits vertical screens: the sidebar folds to icons."
 }
