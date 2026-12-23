@@ -1,7 +1,7 @@
 {
- "build": 6,
- "version": "1.7.1",
- "exe": "MyDesk-win-6.exe",
- "sha256": "6806cb0ae0354a35112207f7e27f21909aaf881984f61474dff18d3384ccf104",
- "notes": "Fits vertical screens: the sidebar folds to icons."
+ "build": 7,
+ "version": "1.6",
+ "exe": "MyDesk-win-7.exe",
+ "sha256": "8e9d65917d8172548cd23ac57c3d1f42fca949bf0330af97e61b5760afb18b76",
+ "notes": "Back to version 1.6."
 }
