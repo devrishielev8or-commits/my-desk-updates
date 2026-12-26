@@ -1,7 +1,7 @@
 {
- "build": 10,
- "version": "1.9.1",
- "exe": "MyDesk-win-10.exe",
- "sha256": "3db38953c00e6b5e70a1e16f8fae52c2ab1498f029b7a948387c0529f464e0b7",
- "notes": "Window tags no longer block buttons: clicks pass through, and a tag fades when you point at it."
+ "build": 11,
+ "version": "1.9.2",
+ "exe": "MyDesk-win-11.exe",
+ "sha256": "36320129c1525f0b3e408d60581a38b11235c1c2b1c9f491f8fa2b2f2a9cad59",
+ "notes": "Tags now sit just above each window, so they cover nothing. On a full-size window they stay on the title bar."
 }
