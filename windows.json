@@ -1,7 +1,7 @@
 {
- "build": 9,
- "version": "1.9",
- "exe": "MyDesk-win-9.exe",
- "sha256": "36b6238eddac65a65373a0cbb06f5ec67f10cd0ecea8f4a877f29814077889dc",
- "notes": "New: Window Tags on the PC. Transfer now sends files of any size."
+ "build": 10,
+ "version": "1.9.1",
+ "exe": "MyDesk-win-10.exe",
+ "sha256": "3db38953c00e6b5e70a1e16f8fae52c2ab1498f029b7a948387c0529f464e0b7",
+ "notes": "Window tags no longer block buttons: clicks pass through, and a tag fades when you point at it."
 }
