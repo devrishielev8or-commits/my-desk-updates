@@ -1,7 +1,7 @@
 {
- "versionCode": 11,
- "versionName": "1.8",
- "apk": "MyDesk-11.apk",
- "sha256": "dddf2938d37e58ce1ead1eecd90b694a67c3c8d59ea5ef74e19bb4be38aa493b",
- "notes": "New tool: Transfer. Send files and notes between phone and PC through your Drive."
+ "versionCode": 12,
+ "versionName": "1.9",
+ "apk": "MyDesk-12.apk",
+ "sha256": "d5ee49ec10d71488182becdf91ee8c5b2cc4d53594efd44ff5a4e6965487f4cc",
+ "notes": "New: Transfer now sends files of any size."
 }
