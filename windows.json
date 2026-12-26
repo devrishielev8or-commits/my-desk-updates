@@ -1,7 +1,7 @@
 {
- "build": 7,
- "version": "1.6",
- "exe": "MyDesk-win-7.exe",
- "sha256": "8e9d65917d8172548cd23ac57c3d1f42fca949bf0330af97e61b5760afb18b76",
- "notes": "Back to version 1.6."
+ "build": 8,
+ "version": "1.8",
+ "exe": "MyDesk-win-8.exe",
+ "sha256": "f53208328298ac194711edd13b9d0ae08b0b4dffbe227af7abd0d267ab03b0a8",
+ "notes": "New tool: Transfer. Send files and notes between phone and PC through your Drive."
 }
