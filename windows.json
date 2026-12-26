@@ -1,7 +1,7 @@
 {
- "build": 8,
- "version": "1.8",
- "exe": "MyDesk-win-8.exe",
- "sha256": "f53208328298ac194711edd13b9d0ae08b0b4dffbe227af7abd0d267ab03b0a8",
- "notes": "New tool: Transfer. Send files and notes between phone and PC through your Drive."
+ "build": 9,
+ "version": "1.9",
+ "exe": "MyDesk-win-9.exe",
+ "sha256": "36b6238eddac65a65373a0cbb06f5ec67f10cd0ecea8f4a877f29814077889dc",
+ "notes": "New: Window Tags on the PC. Transfer now sends files of any size."
 }
